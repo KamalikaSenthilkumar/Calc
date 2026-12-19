@@ -1,0 +1,49 @@
+.calc{
+    border: 1px black solid;
+    height: 250px;
+    width: 200px;
+    background-color: rgba(85, 83, 83, 0.381);
+    margin-top: 150;
+    margin-left: 600;
+}
+.row1{
+    border: 1px rgba(0, 0, 0, 0) solid;
+    margin: 10px;
+    margin-top: 30;
+}
+.row2{
+    border: 1px rgba(0, 0, 0, 0) solid;
+    margin: 10px;
+}
+.row3{
+    border: 1px rgba(0, 0, 0, 0) solid;
+    margin: 10px;
+}
+.row4{
+    border: 1px rgba(0, 0, 0, 0) solid;
+    margin: 10px;
+}
+.inputbox{
+    border: 1px black solid;
+    margin-top: 20px;
+    padding: 5px;
+    width: 170;
+    margin-left: 9px;
+    background-color: rgba(75, 74, 74, 0.653);  
+}
+.row1 button{
+    margin-left: 10;
+}
+.row2 button{
+    margin-left: 10;
+}
+.row3 button{
+    margin-left: 10;
+}
+.row4 button{
+    margin-left: 5;
+}
+h2{
+    margin-left: 600;
+    margin-top: 100;
+}
